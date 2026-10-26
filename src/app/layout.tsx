@@ -109,6 +109,9 @@ export const metadata: Metadata = {
   },
   manifest: "/manifest.webmanifest",
   category: "technology",
+  verification: {
+    google: "_s69yEWcUEMInHUGLh6jOLoNCEpZNYfygx143lwxl4E",
+  },
 };
 
 export const viewport: Viewport = {
