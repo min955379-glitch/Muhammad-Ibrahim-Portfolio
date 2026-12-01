@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "functions": {
+    "api/gateway.js": {
+      "includeFiles": "{index.html,bluepeak-terminal.css,market-core.js,pattern-scanner.js,scan-watched-assets.js,bluepeak-access-ui.js,bluepeak-design-system.css,bluepeak-ui.js,admin-dashboard.html,admin-users.html,admin-portal.js,favicon.svg,fonts/**}"
+    }
+  },
+  "routes": [
+    { "src": "/(.*)", "dest": "/api/gateway?path=$1" }
+  ]
+}
